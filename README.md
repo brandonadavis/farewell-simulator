@@ -5,7 +5,7 @@ This is a game created for Global Game Jam 2017 at the UNC Chapel Hill location.
 Created by:
 * Hastings Greer @QuadmasterXLII
 * Austin Wang @dafondo
-* Brandon Davis @subdavis
+* Brandon Davis @brandonadavis
 * Forrest Li @floryst
 
 Gameplay:
